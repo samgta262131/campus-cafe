@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Americano", "description": "กาแฟดำหอมละมุน", "price": 55, "category": "coffee", "isNew": true },
+  { "id": 2, "name": "Iced Latte", "description": "นมสดเข้ากับเอสเปรสโซ", "price": 65, "category": "coffee" },
+  { "id": 3, "name": "Thai Tea", "description": "ชาไทยหอมมัน", "price": 60, "category": "tea" },
+  { "id": 4, "name": "Matcha Latte", "description": "มัทฉะนมเย็น", "price": 70, "category": "tea", "isNew": true },
+  { "id": 5, "name": "Butter Croissant", "description": "ครัวซองต์เนยสดอบกรอบ", "price": 48, "category": "bakery" },
+  { "id": 6, "name": "Orange Juice", "description": "น้ำส้มคั้นสด", "price": 75, "category": "juice", "soldOut": true }
+]
